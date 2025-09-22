@@ -1,0 +1,16 @@
+from django.shortcuts import render
+
+from django.shortcuts import HttpResponse
+
+
+
+def hello(request):
+    return HttpResponse("Hello world")
+
+def salomlash(request, ism):
+    ism = input("Ismingizni kiriting: ")
+
+    return HttpResponse(f"Assalomu alaykum {ism}")
+
+
+
